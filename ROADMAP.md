@@ -9,6 +9,14 @@
 
 ---
 
+### Post-Chimera `CP0` / `CP1` Restructure (2026-12-01 — MAJOR HIERARCHY INVERSION)
+- **Promote High-$N$ Powerhouses to Primary `CP1` Pillars:** To eliminate Chimera's small-$N$ (`N ~ 300–1,000`) 9-df power trap, invert the `CP1` priority order:
+  1. **Primary `CP1` Powerhouses (High-$N$, Zero-Repeat / Matched Controls):** `GLORI vs eTAM-seq v1` (`N = 50k–170k` `DRACH`), `Dorado RNA004 native vs IVT/GLORI` (`N = 50k–500k`), **Ishigami/Kinney 2024 risdiplam vs branaplam MPSA** (`N = 32,768` synthetic variants), and `Ribonanza DMS/2A3` (`RNAfold` residual check).
+  2. **Small-$N$ Fixed-Register Hairpin Oracles (TRUB1 `Ψ`, NSUN6 `m5C`, Drosha pri-miRNA; `N_dev ~ 150–600`):** Do **NOT** run an unpooled 9-df 2,016-pair scan! Test these strictly in Stage 1 via **1-df signed `WC+GU` + `GU-vs-AC` strandedness + on-vs-off anti-diagonal pooling** inside the Python prototype, with exact `CP0` `MDE_80%` verified upfront!
+- **Anti-Saturation & Baseline Rules:** Enforce strict region × CDS-frame × GC × EJC matching + `mmseqs2` 80%-identity deduplication + 1-line distinct-3-mer & `RNAfold p_unpaired` baselines in `CP0`/`CP1`, and never rescue a null assay/drug `dd` with vs-transcriptome hits.
+
+---
+
 ## Stage 1 — Zero-Rust Fast-Kill Funnel (`CP0` → `CP1`)
 
 ### Checkpoint `CP0` — Design, 3-Way Locked Splits & Real-Genome Null-Oracle Lock
@@ -60,3 +68,4 @@
 
 ## Changelog
 - **2026-12-01:** Initialized repository from `WEFT/adventures/META_PLAN.md` & `docs/BLUEPRINT.md` (`CP0` ready).
+- **2026-12-01 (Post-Chimera Update):** Added 6 universal `META_PLAN.md` §3.7 safeguards (`CP0` `N`/`MDE_80%`, mappability/repeat/3-mer baselines, anti-saturation geometric gate, live download check, first-line vault guard) + track-specific `CP0`/`CP1` restructures.

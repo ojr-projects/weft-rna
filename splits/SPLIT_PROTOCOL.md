@@ -2,6 +2,8 @@
 
 > **Mandatory Rule (`docs/META_PLAN.md` §3.3):** All three splits MUST be defined, generated deterministically, and SHA256-hashed during **`CP0`** *before* inspecting any positive discovery data. **`VAULT_FINAL` MUST remain untouched until `CP3` is explicitly signed off.**
 
+> **Post-Chimera Hierarchy & Power Lock (2026-12-01):** High-$N$ pillars (`GLORI vs eTAM-seq`, `Dorado vs IVT`, `Ishigami/Kinney MPSA`, `Ribonanza`) lead `CP1`. Small-$N$ TRUB1/NSUN6/Drosha oracles (`N_dev ~ 150–600`) must use 1-df signed `WC+GU` + `GU-vs-AC` + on-vs-off anti-diagonal pooling (never 9-df whole-matrix scans) with `CP0` `MDE_80%` reported upfront.
+
 ## Planned Split Architecture (Populate Exact Counts & Hashes at `CP0`)
 - **`DEV`:** Even chromosomes (`mmseqs2` 80%-identity clustered!) + dev MPSA variants + dev Ribonanza subset.
 - **`VAL_DEV`:** Secondary dev clusters / chromosomes for CP1–CP3 audit follow-ups.
